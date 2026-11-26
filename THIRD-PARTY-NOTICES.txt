@@ -1,0 +1,12 @@
+FONT
+The display font embedded in assets/site.css carries this notice (from the original page header):
+
+  Upstream-Name: Open Sans
+  Source: https://www.opensans.com/
+  Copyright: Digitized data copyright (c) 2010-2011, Google Corporation.
+  License: Apache-2.0
+  Full text: http://www.apache.org/licenses/LICENSE-2.0
+
+MUSIC
+The film on the home page uses "Inflation (Boombox Version)" by E.Cole I (P Hit Me Beats).
+Not licensed by this repository. Confirm usage rights before publishing.

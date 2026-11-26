@@ -1,0 +1,7 @@
+Copyright (c) 2026 Event Tech Research Ltd. All rights reserved.
+
+The text, images, film and layout of this site are the property of Event Tech Research Ltd
+and may not be copied, reused or redistributed without written permission.
+
+Third-party material (including the soundtrack credited on the home page and the font
+noted in THIRD-PARTY-NOTICES.txt) belongs to its respective owners and is not covered by this notice.
